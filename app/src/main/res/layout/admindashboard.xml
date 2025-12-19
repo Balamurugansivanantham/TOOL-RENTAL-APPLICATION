@@ -1,0 +1,69 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="20dp"
+    android:background="@drawable/first">
+
+    <TextView
+        android:id="@+id/admin_welcome"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Welcome, Admin!"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="@color/white"
+        android:layout_centerHorizontal="true" />
+
+    <Button
+        android:id="@+id/manage_tools_btn"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Manage Tools"
+        android:layout_below="@id/admin_welcome"
+        android:layout_marginTop="40dp"
+        android:background="@color/black"
+        android:textColor="@android:color/white" />
+
+    <Button
+        android:id="@+id/view_orders_btn"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="View Orders"
+        android:layout_below="@id/manage_tools_btn"
+        android:layout_marginTop="20dp"
+        android:background="@color/black"
+        android:textColor="@android:color/white" />
+
+    <Button
+        android:id="@+id/manage_users_btn"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Manage Users"
+        android:layout_below="@id/view_orders_btn"
+        android:layout_marginTop="20dp"
+        android:background="@color/black"
+        android:textColor="@android:color/white" />
+
+    <!-- ✅ New Button: View Payments -->
+    <Button
+        android:id="@+id/view_payments_btn"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="View Payments"
+        android:layout_below="@id/manage_users_btn"
+        android:layout_marginTop="20dp"
+        android:background="@color/black"
+        android:textColor="@android:color/white" />
+
+    <Button
+        android:id="@+id/logout_btn"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Logout"
+        android:layout_alignParentBottom="true"
+        android:layout_centerHorizontal="true"
+        android:layout_marginBottom="30dp"
+        android:background="@android:color/holo_red_dark"
+        android:textColor="@android:color/white" />
+
+</RelativeLayout>

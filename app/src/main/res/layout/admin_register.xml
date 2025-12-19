@@ -1,0 +1,33 @@
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="20dp"
+    android:background="@drawable/first">
+
+    <EditText
+        android:id="@+id/admin_username"
+        android:layout_width="match_parent"
+        android:layout_height="49dp"
+        android:hint="Username"
+        android:textColor="@color/white"/>
+
+    <EditText
+        android:id="@+id/admin_password"
+        android:layout_width="match_parent"
+        android:layout_height="49dp"
+        android:hint="Password"
+        android:inputType="textPassword"
+        android:layout_below="@id/admin_username"
+        android:layout_marginTop="16dp"
+        android:textColor="@color/white"/>
+
+    <Button
+        android:id="@+id/register_admin_btn"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Register Admin"
+        android:layout_below="@id/admin_password"
+        android:layout_marginTop="16dp" />
+
+</RelativeLayout>

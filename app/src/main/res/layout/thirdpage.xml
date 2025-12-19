@@ -1,0 +1,199 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/first"
+    android:padding="10dp"
+    android:layout_margin="8dp"
+    android:elevation="4dp">
+
+    <!-- First Item (Sprayer) -->
+    <LinearLayout
+        android:id="@+id/layoutItem1"
+        android:layout_width="180dp"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="8dp"
+        android:layout_alignParentStart="true"
+        android:background="@android:color/white">
+
+        <ImageView
+            android:id="@+id/imageTool1"
+            android:layout_width="150dp"
+            android:layout_height="150dp"
+            android:scaleType="centerCrop"
+            android:src="@drawable/cuttingmachine" />
+
+        <TextView
+            android:id="@+id/textViewToolName1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Cutting Machine"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="@android:color/black"
+            android:layout_marginTop="5dp" />
+
+        <TextView
+            android:id="@+id/textViewToolRent1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Rent: ₹150/day"
+            android:textSize="14sp"
+            android:textColor="@android:color/darker_gray"
+            android:layout_marginTop="4dp" />
+
+        <Button
+            android:id="@+id/buttonOrder1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Order"
+            android:textColor="@android:color/white"
+            android:background="@color/black"
+            android:layout_marginTop="8dp"/>
+    </LinearLayout>
+
+    <!-- Second Item (Grass Cutter) -->
+    <LinearLayout
+        android:id="@+id/layoutItem2"
+        android:layout_width="180dp"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="8dp"
+        android:layout_toEndOf="@id/layoutItem1"
+        android:layout_marginStart="16dp"
+        android:background="@android:color/white">
+
+        <ImageView
+            android:id="@+id/imageTool2"
+            android:layout_width="150dp"
+            android:layout_height="150dp"
+            android:scaleType="centerCrop"
+            android:src="@drawable/img_1" />
+
+        <TextView
+            android:id="@+id/textViewToolName2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Drilling Machine"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="@android:color/black"
+            android:layout_marginTop="5dp" />
+
+        <TextView
+            android:id="@+id/textViewToolRent2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Rent: ₹200/day"
+            android:textSize="14sp"
+            android:textColor="@android:color/darker_gray"
+            android:layout_marginTop="4dp" />
+
+        <Button
+            android:id="@+id/buttonOrder2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Order"
+            android:textColor="@android:color/white"
+            android:background="@color/black"
+            android:layout_marginTop="8dp"/>
+    </LinearLayout>
+
+    <!-- Third Item (Drill Machine) -->
+    <LinearLayout
+        android:id="@+id/layoutItem3"
+        android:layout_width="180dp"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="8dp"
+        android:layout_below="@id/layoutItem1"
+        android:layout_alignStart="@id/layoutItem1"
+        android:layout_marginTop="16dp"
+        android:background="@android:color/white">
+
+        <ImageView
+            android:id="@+id/imageTool3"
+            android:layout_width="150dp"
+            android:layout_height="150dp"
+            android:scaleType="centerCrop"
+            android:src="@drawable/welding" />
+
+        <TextView
+            android:id="@+id/textViewToolName3"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Welding Machine"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="@android:color/black"
+            android:layout_marginTop="5dp" />
+
+        <TextView
+            android:id="@+id/textViewToolRent3"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Rent: ₹500/day"
+            android:textSize="14sp"
+            android:textColor="@android:color/darker_gray"
+            android:layout_marginTop="4dp" />
+
+        <Button
+            android:id="@+id/buttonOrder3"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Order"
+            android:textColor="@android:color/white"
+            android:background="@color/black"
+            android:layout_marginTop="8dp"/>
+    </LinearLayout>
+
+    <!-- Fourth Item (Welding Machine) -->
+    <LinearLayout
+        android:id="@+id/layoutItem4"
+        android:layout_width="180dp"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="8dp"
+        android:layout_below="@id/layoutItem2"
+        android:layout_alignStart="@id/layoutItem2"
+        android:layout_marginTop="16dp"
+        android:background="@android:color/white">
+
+        <ImageView
+            android:id="@+id/imageTool4"
+            android:layout_width="150dp"
+            android:layout_height="150dp"
+            android:scaleType="centerCrop"
+            android:src="@drawable/tape" />
+
+        <TextView
+            android:id="@+id/textViewToolName4"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Tape"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="@android:color/black"
+            android:layout_marginTop="5dp" />
+
+        <TextView
+            android:id="@+id/textViewToolRent4"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Rent: ₹50/day"
+            android:textSize="14sp"
+            android:textColor="@android:color/darker_gray"
+            android:layout_marginTop="4dp" />
+
+        <Button
+            android:id="@+id/buttonOrder4"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Order"
+            android:textColor="@android:color/white"
+            android:background="@color/black"
+            android:layout_marginTop="8dp"/>
+    </LinearLayout>
+
+</RelativeLayout>

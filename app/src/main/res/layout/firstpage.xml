@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/first"
+    android:padding="16dp">
+
+    <TextView
+        android:id="@+id/title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:text="Tool Rental App"
+        android:textAlignment="center"
+        android:textColor="@color/white"
+        android:textSize="24sp"
+        android:textStyle="bold" />
+
+    <SearchView
+        android:id="@+id/searchView"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_below="@id/title"
+        android:layout_marginTop="20dp"
+        android:background="@color/white"/>
+
+    <CheckBox
+        android:id="@+id/checkBox_farming"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_below="@id/searchView"
+        android:layout_marginTop="20dp"
+        android:text="FARMING TOOL"
+        android:textColor="@color/white"
+        android:textSize="18sp"/>
+
+    <CheckBox
+        android:id="@+id/checkBox_construction"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_below="@id/checkBox_farming"
+        android:layout_marginTop="10dp"
+        android:text="CONSTRUCTION TOOL"
+        android:textColor="@color/white"
+        android:textSize="18sp"/>
+
+    <CheckBox
+        android:id="@+id/checkBox_electrical"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_below="@id/checkBox_construction"
+        android:layout_marginTop="10dp"
+        android:text="ELECTRICAL TOOL"
+        android:textColor="@color/white"
+        android:textSize="18sp"/>
+
+    <CheckBox
+        android:id="@+id/checkBox_plumbing"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_below="@id/checkBox_electrical"
+        android:layout_marginTop="10dp"
+        android:text="PLUMBING TOOL"
+        android:textColor="@color/white"
+        android:textSize="18sp"/>
+
+    <Button
+        android:id="@+id/button_submit"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_alignParentBottom="true"
+        android:layout_marginTop="20dp"
+        android:layout_marginBottom="165dp"
+        android:background="@color/black"
+        android:text="Submit"
+        android:textColor="@android:color/white"
+        android:textSize="16sp" />
+
+</RelativeLayout>
